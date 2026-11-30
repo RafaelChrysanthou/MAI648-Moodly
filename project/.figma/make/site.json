@@ -1,0 +1,10 @@
+{
+  "description": "Moodly is an AI-driven activity planner that tailors suggestions based on your mood, budget, time, location, and interests, enhancing your leisure experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
